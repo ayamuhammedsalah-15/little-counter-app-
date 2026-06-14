@@ -1,0 +1,55 @@
+body{
+    background-image: url("street.jpg");
+    background-size: cover;
+    font-family: "Chelsea Market", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+}
+
+h1{
+    font-size: 50px;
+    margin-top: 20px;
+    margin-bottom: none;
+}
+
+h2{
+    
+    font-size: 50px;
+    margin-top: 20px;
+    margin-bottom: none;
+}
+
+#increment-btn{
+    padding: 15px;
+    padding-right: 20px;
+    padding-left: 20px;
+    border-radius: 24px;
+    color:white;
+    background-color: black;
+    border: none;
+    font-family: "Chelsea Market", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+}
+
+#save-btn{
+    margin-top: 16px;
+    padding: 15px;
+    padding-right: 20px;
+    padding-left: 20px;
+    border-radius: 24px;
+    color:white;
+    background-color: black;
+    border: none;
+    font-family: "Chelsea Market", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+}
+
+p{
+    font-size: larger;
+    color:white;
+}
